@@ -1,0 +1,20 @@
+# Generated config (contains credentials — never commit)
+config.json
+
+# Health data synced from phone
+health-bridge/health_data.json
+health-bridge/last_sync.json
+
+# Journal state
+journal/last_run.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

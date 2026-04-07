@@ -1,0 +1,47 @@
+{
+  "hostname": "YOUR-PC-NAME",
+  "aw_host": "http://localhost:5600/api/0",
+  "adb_device": "YOUR_ADB_DEVICE_ID",
+  "poll_interval": 300,
+
+  "habitica": {
+    "enabled": false,
+    "user_id": "",
+    "api_token": "",
+    "task_ids": {
+      "impulse_control": "",
+      "no_bad_habits": ""
+    }
+  },
+
+  "journal": {
+    "enabled": true,
+    "sessions": ["morning", "midday", "evening"],
+    "times": {
+      "morning": "07:30",
+      "midday": "13:00",
+      "evening": "21:30"
+    },
+    "whisper_model": "base"
+  },
+
+  "focus_blocker": {
+    "enabled": true,
+    "threshold_minutes": 3,
+    "poll_interval": 60,
+    "title_keywords": [
+      "youtube", "instagram", "twitter", "tiktok", "reddit",
+      "twitch", "netflix", "facebook", "reels", "shorts"
+    ],
+    "blocklist": [
+      "youtube.com", "www.youtube.com",
+      "instagram.com", "www.instagram.com",
+      "twitter.com", "x.com", "www.x.com",
+      "tiktok.com", "www.tiktok.com",
+      "reddit.com", "www.reddit.com",
+      "twitch.tv", "www.twitch.tv",
+      "netflix.com", "www.netflix.com",
+      "facebook.com", "www.facebook.com"
+    ]
+  }
+}
